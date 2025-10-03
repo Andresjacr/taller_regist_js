@@ -1,0 +1,13 @@
+.card {
+  margin-top: 1rem;
+}
+
+.table {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.table th,
+.table td {
+  padding: 0.5rem;
+}
